@@ -25,22 +25,18 @@ tap이나 ctrl+k등 을 누르면 Ai가 자동으로 자동성을 해준다.
 [cursor ai 단축키 정리](https://wikidocs.net/278786)
 
 # 명령어 정리
-/explain : 선택한 코드 또는 파일의 동작을 설명함
-/refactor : 코드 구조를 더 깔끔하게 리팩토링
-/optimize : 성능을 개선하거나 코드 효율을 높임
-/fix : 오류가 있는 코드 수정
-/test : 선택한 코드에 대한 테스트 코드 생성
-/add comments : 주석 자동 추가 (코드 설명 주석 삽입)
-/remove comments : 코드에서 주석 제거
-/docstring : 함수나 클래스에 docstring 자동 생성
-/rename symbol : 변수/함수 이름을 더 명확하게 변경
-/translate : 선택한 코드를 다른 언어로 변환 (예: Python → JavaScript)
-/explain changesGit : 변경사항을 자동으로 설명 (커밋 메시지 작성 등)
-/write commit message : 변경된 코드 기반으로 커밋 메시지 자동 작성
-/summarize file : 파일 전체 요약
-/find bugs : 코드에서 버그 탐색 및 설명
-/ask : 자연어 질문 → AI가 코드 기반으로 대답
-
-<!--EndFragment-->
-</body>
-</html>
+/explain : 선택한 코드 또는 파일의 동작을 설명함 <br>
+/refactor : 코드 구조를 더 깔끔하게 리팩토링 <br>
+/optimize : 성능을 개선하거나 코드 효율을 높임 <br>
+/fix : 오류가 있는 코드 수정 <br>
+/test : 선택한 코드에 대한 테스트 코드 생성 <br>
+/add comments : 주석 자동 추가 (코드 설명 주석 삽입) <br>
+/remove comments : 코드에서 주석 제거 <br>
+/docstring : 함수나 클래스에 docstring 자동 생성 <br>
+/rename symbol : 변수/함수 이름을 더 명확하게 변경 <br>
+/translate : 선택한 코드를 다른 언어로 변환 (예: Python → JavaScript) <br>
+/explain changesGit : 변경사항을 자동으로 설명 (커밋 메시지 작성 등) <br>
+/write commit message : 변경된 코드 기반으로 커밋 메시지 자동 작성 <br>
+/summarize file : 파일 전체 요약 <br>
+/find bugs : 코드에서 버그 탐색 및 설명 <br>
+/ask : 자연어 질문 → AI가 코드 기반으로 대답 <br>

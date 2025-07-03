@@ -11,3 +11,6 @@ AI 정리 페이지:
 
 # 2주차 과제
 [apache && json 공부 및 워크플로우 완성](https://github.com/aksrud/AI-wiki/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94)
+
+# 2주차 스터디
+[]()
